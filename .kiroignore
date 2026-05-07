@@ -1,0 +1,39 @@
+# Secrets and credentials
+.env
+.env.*
+
+# Private directories
+secrets/
+private/
+
+
+# Environment files with credentials
+.env.local
+.env.production
+
+# Keep the template accessible
+!.env.example
+
+# Certificate and key files
+*.pem
+*.key
+*.p12
+credentials/
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Data files
+*.sql
+*.dump
+data/exports/
+
+# Customer data directories
+customer-data/
+pii/
+
+# Audit and compliance docs
+compliance/internal/
+audit-reports/

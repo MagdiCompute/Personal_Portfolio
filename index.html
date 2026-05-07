@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mamadou Gando Diallo – Cloud Architect &amp; AI/ML Engineer</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" class="hero-photo" href="hero-photo.jpg" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- AOS 2.3.4 stylesheet -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">Mamadou G. Diallo</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#hero" class="nav-link active" data-i18n="nav.hero">Home</a></li>
+        <li><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#certifications" class="nav-link" data-i18n="nav.certifications">Certifications</a></li>
+        <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <button class="lang-toggle" id="lang-toggle" aria-label="Toggle language">
+        <span class="lang-flag">🇬🇧</span>
+        <span class="lang-code">EN</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" role="menu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#hero" class="mobile-link" role="menuitem" data-i18n="nav.hero">Home</a></li>
+        <li><a href="#about" class="mobile-link" role="menuitem" data-i18n="nav.about">About</a></li>
+        <li><a href="#skills" class="mobile-link" role="menuitem" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#certifications" class="mobile-link" role="menuitem" data-i18n="nav.certifications">Certifications</a></li>
+        <li><a href="#projects" class="mobile-link" role="menuitem" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#contact" class="mobile-link" role="menuitem" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" aria-label="Hero">
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+      <img src="hero-photo.jpg" alt="Mamadou Gando Diallo" class="hero-photo" />
+      <h1 class="hero-name">Mamadou Gando Diallo</h1>
+      <p class="hero-title" data-i18n="hero.title">Cloud Architect &amp; AI/ML Engineer</p>
+      <p class="hero-tagline" data-i18n="hero.tagline">Specialising in AWS cloud architecture and AI/ML services — building scalable, intelligent solutions in the cloud.</p>
+      <div class="hero-cta">
+        <a href="#certifications" class="btn btn-primary" data-i18n="hero.cta.certifications">View Certifications</a>
+        <a href="#contact" class="btn btn-secondary" data-i18n="hero.cta.contact">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" aria-label="About">
+    <div class="section-container">
+      <h2 class="section-title" data-aos="fade-up" data-i18n="about.title">About Me</h2>
+      <div class="about-wrapper">
+        <div class="about-graphic" data-aos="fade-right">
+          <!-- AWS-themed graphic placeholder -->
+          <div class="aws-graphic-placeholder" aria-label="AWS cloud graphic">
+            <span class="aws-icon">☁️</span>
+            <span class="aws-label">AWS</span>
+          </div>
+        </div>
+        <div class="about-bio" data-aos="fade-left">
+          <p data-i18n="about.bio">I possess a comprehensive understanding of cloud architecture, infrastructure design, and AI/ML services within the AWS ecosystem. My portfolio showcases extensive hands-on experience. I am passionate about cloud technologies.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" aria-label="Skills">
+    <div class="section-container">
+      <h2 class="section-title" data-aos="fade-up" data-i18n="skills.title">Skills</h2>
+      <div class="skills-grid">
+        <!-- Populated by renderSkills() in main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" aria-label="Certifications">
+    <div class="section-container">
+      <h2 class="section-title" data-aos="fade-up" data-i18n="certifications.title">Certifications</h2>
+      <div class="certs-grid">
+        <!-- Populated by renderCertifications() in main.js -->
+      </div>
+      <div class="engagement-badges" aria-label="Engagement badges">
+        <h3 class="subsection-title" data-aos="fade-up" data-i18n="certifications.engagement">Engagement Badges</h3>
+        <!-- Populated by renderCertifications() in main.js -->
+      </div>
+      <div class="training-badges" aria-label="Training badges">
+        <h3 class="subsection-title" data-aos="fade-up" data-i18n="certifications.training">Training Badges</h3>
+        <!-- Populated by renderCertifications() in main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" aria-label="Projects">
+    <div class="section-container">
+      <h2 class="section-title" data-aos="fade-up" data-i18n="projects.title">Projects</h2>
+      <div class="projects-grid">
+        <!-- Populated by renderProjects() in main.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" aria-label="Contact">
+    <div class="section-container">
+      <h2 class="section-title" data-aos="fade-up" data-i18n="contact.title">Contact</h2>
+      <div class="contact-wrapper">
+        <div class="contact-info-col" data-aos="fade-right">
+          <h3 data-i18n="contact.getInTouch">Get in Touch</h3>
+          <ul class="contact-info-list" role="list">
+            <li class="contact-info-item">
+              <span class="contact-info-icon" aria-hidden="true">📞</span>
+              <a href="tel:+22379092516" class="contact-info-link">+223 79 09 25 16</a>
+            </li>
+            <li class="contact-info-item">
+              <span class="contact-info-icon" aria-hidden="true">✉️</span>
+              <a href="mailto:mamadougandodiallo9@gmail.com" class="contact-info-link">mamadougandodiallo9@gmail.com</a>
+            </li>
+            <li class="contact-info-item">
+              <span class="contact-info-icon" aria-hidden="true">📍</span>
+              <span class="contact-info-text">Doumanzana, Bamako, Mali</span>
+            </li>
+          </ul>
+        </div>
+        <div class="contact-social-col" data-aos="fade-left">
+          <h3 data-i18n="contact.connect">Connect</h3>
+          <ul class="social-links" role="list">
+            <li>
+              <a href="https://www.linkedin.com/in/mamadou-gando-diallo" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn profile">
+                <span class="social-icon" aria-hidden="true">💼</span> LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/MagdiCompute" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub profile">
+                <span class="social-icon" aria-hidden="true">🐙</span> GitHub
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AOS 2.3.4 -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Particles.js 2.0.0 -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+  <!-- Main app logic (ES module — imports data.js internally) -->
+  <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
